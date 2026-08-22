@@ -1,2 +1,2 @@
-# Welcome to the MEP-RELEASES wiki!
-Please contribute
+# Welcome to the MOMO-WIKI!
+(This is my first wiki so pls help me)
